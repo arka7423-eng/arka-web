@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Belajar Matematika Kelas 8 - Untuk Nayma ❤️</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f7f0ff;margin:0}
+header{background:linear-gradient(135deg,#ff6b9d,#ff8fab);color:#fff;text-align:center;padding:40px}
+.container{max-width:1000px;margin:auto;padding:20px}
+.card{background:#fff;border-radius:16px;padding:20px;margin:20px 0;box-shadow:0 4px 12px rgba(0,0,0,.1)}
+button{background:#2563eb;color:#fff;border:none;padding:10px 15px;border-radius:8px;cursor:pointer}
+.content,.jawaban{display:none}
+.content{margin-top:15px;padding:15px;background:#eef4ff;border-radius:10px}
+.latihan{background:#fff8dc;padding:12px;border-radius:10px;margin-top:10px}
+.jawaban{background:#e8fff0;padding:10px;border-radius:8px;margin-top:10px}
+</style>
+</head>
+<body>
+<header>
+<h1>📚 Matematika Kelas 8 SMP</h1>
+<p>Kurikulum Merdeka • Materi Lengkap • Latihan Soal</p>
+<h2>❤️ Semangat Nayma ❤️</h2>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>1. Bilangan Berpangkat dan Bentuk Akar</h2>
+<button onclick="toggleContent('m1')">Lihat Materi</button>
+<div class="content" id="m1">
+<p>Bilangan berpangkat adalah perkalian berulang.</p>
+<p><b>Rumus:</b> aⁿ = a × a × ... sebanyak n kali.</p>
+<p>Contoh: 3⁴ = 3×3×3×3 = 81</p>
+<div class="latihan">
+<p>Latihan: Hitung 5²</p>
+<button onclick="showAnswer('j1')">Lihat Jawaban</button>
+<div class="jawaban" id="j1">5² = 25</div>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h2>2. Teorema Pythagoras</h2>
+<button onclick="toggleContent('m2')">Lihat Materi</button>
+<div class="content" id="m2">
+<p>Rumus: a² + b² = c²</p>
+<p>Contoh: 6² + 8² = 100 → c = 10</p>
+<div class="latihan">
+<p>Latihan: sisi 5 cm dan 12 cm.</p>
+<button onclick="showAnswer('j2')">Lihat Jawaban</button>
+<div class="jawaban" id="j2">c = 13 cm</div>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h2>3. SPLDV</h2>
+<button onclick="toggleContent('m3')">Lihat Materi</button>
+<div class="content" id="m3">
+<p>x + y = 12, x − y = 4</p>
+<p>Hasil: x = 8, y = 4</p>
+<div class="latihan">
+<p>x+y=20, x-y=4</p>
+<button onclick="showAnswer('j3')">Lihat Jawaban</button>
+<div class="jawaban" id="j3">x=12, y=8</div>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h2>4. Koordinat Kartesius</h2>
+<button onclick="toggleContent('m4')">Lihat Materi</button>
+<div class="content" id="m4">
+<p>Titik A(3,4) berarti 3 ke kanan dan 4 ke atas.</p>
+<div class="latihan">
+<p>B(5,2)</p>
+<button onclick="showAnswer('j4')">Lihat Jawaban</button>
+<div class="jawaban" id="j4">5 ke kanan, 2 ke atas</div>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h2>5. Persamaan Garis Lurus</h2>
+<button onclick="toggleContent('m5')">Lihat Materi</button>
+<div class="content" id="m5">
+<p>Rumus: y = mx + c</p>
+<p>Contoh: y=2x+3, x=4 → y=11</p>
+<div class="latihan">
+<p>y=3x+2, x=5</p>
+<button onclick="showAnswer('j5')">Lihat Jawaban</button>
+<div class="jawaban" id="j5">y=17</div>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h2>6. Statistika</h2>
+<button onclick="toggleContent('m6')">Lihat Materi</button>
+<div class="content" id="m6">
+<p>Mean = jumlah data ÷ banyak data.</p>
+<p>Data 4,6,8,10,12 → Mean = 8</p>
+<div class="latihan">
+<p>2,4,6,8,10</p>
+<button onclick="showAnswer('j6')">Lihat Jawaban</button>
+<div class="jawaban" id="j6">Mean = 6</div>
+</div>
+</div>
+</div>
+
+</div>
+
+<script>
+function toggleContent(id){
+ const c=document.getElementById(id);
+ c.style.display=(c.style.display==="block")?"none":"block";
+}
+function showAnswer(id){
+ const a=document.getElementById(id);
+ a.style.display=(a.style.display==="block")?"none":"block";
+}
+</script>
+</body>
+</html>
